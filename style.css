@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-family: 'inter', Georgia, 'Times New Roman', Times, serif;
+    width:100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #262c36;
+}
+#container{
+    height: 600px;
+    min-width: 550px;
+    background-color: #1F2937;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+#container #inputsection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #6943FF;
+    height: 250px;
+    margin:5px 5px 0px 5px;
+    gap: 30px;
+    border-radius: 6px;
+    position: relative;
+    z-index: 1;
+}
+#inputsection h2{
+    font-size: 1.6rem;
+    text-align: center;
+    color: #F4F4F4;
+    margin-bottom: 170px;
+    position: absolute;
+    font-weight: bold;
+}
+#inputsection #input-area{
+    width: 83px;
+    text-align: center;
+    height: 60px;
+    border: 2px solid #B295FF;
+    background-color: #6943FF;
+    color: #F4F4F4; 
+    font-size: 2.7rem;
+    font-weight: 700;
+    margin-top: 60px;
+    border-radius: 4px;
+}
+#inputsection #convert-btn{
+    width: 100px;
+    height: 35px;
+    border: 1px #6943FF;
+    border-radius: 6px;
+    font-weight: 535;
+    font-size: 0.9em;
+    transition: 0.1s ease-in-out;
+    position: relative;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+#inputsection #convert-btn:hover{
+    transform: scale(1.05);
+    box-shadow: blur 0px 0px 3px rgb(71, 71, 71);
+}
+#inputsection #convert-btn:active{
+    transform: scale(1);
+}
+
+#output-area{
+    display: flex;
+    background-color: #1F2937;
+    flex-direction: column;
+    margin: -15px 5px 0px 5px;
+    gap: 30px;
+    justify-content: space-around;
+    align-items: center;
+    height: 56%;
+    position: relative;
+    z-index: 2;
+    padding-top: 20px;
+    gap: 10px;
+    text-align: center;
+}
+#output-area #length-out{
+    background-color: #273549;
+    width: 95%;
+    min-height: 90px;
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+h3{
+    color: #CCC1FF;
+    font-weight: 450;
+}
+#volume-out{
+    background-color: #273549;
+    width: 95%;
+    min-height: 90px;
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+#mass-out{
+    background-color: #273549;
+    width: 95%;
+    min-height: 90px;
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+h4{
+    color: #F4F4F4;
+    font-weight: 500;
+    font-size: 0.8rem;
+}
